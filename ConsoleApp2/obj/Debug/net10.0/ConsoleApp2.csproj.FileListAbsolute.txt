@@ -1,0 +1,15 @@
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2.deps.json
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2.runtimeconfig.json
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2.dll
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/bin/Debug/net10.0/ConsoleApp2.pdb
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.GeneratedMSBuildEditorConfig.editorconfig
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.AssemblyInfoInputs.cache
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.AssemblyInfo.cs
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.csproj.CoreCompileInputs.cache
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.dll
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/refint/ConsoleApp2.dll
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.pdb
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.genruntimeconfig.cache
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ref/ConsoleApp2.dll
+/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/obj/Debug/net10.0/ConsoleApp2.sourcelink.json

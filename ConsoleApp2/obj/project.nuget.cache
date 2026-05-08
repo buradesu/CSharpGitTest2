@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "lHFriGfceVc=",
+  "success": true,
+  "projectFilePath": "/home/buradesu/Code/DotNet/ConsoleApp1/ConsoleApp2/ConsoleApp2.csproj",
+  "expectedPackageFiles": [
+    "/home/buradesu/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.4/microsoft.aspnetcore.app.ref.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
